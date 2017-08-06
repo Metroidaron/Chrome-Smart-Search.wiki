@@ -1,0 +1,1 @@
+Development Wiki, discussion and planning of new features for Chrome Smart Search.
