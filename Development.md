@@ -1,5 +1,9 @@
 Development Wiki, discussion and planning of new features for Chrome Smart Search.
 
+> Until a working version of the tool is produced, I (Metroidaron) plan on working directly on the Master Branch for the majority of this period.
+
+***
+
 # Home Page/Base Page
 
 ### Page Layers Design
